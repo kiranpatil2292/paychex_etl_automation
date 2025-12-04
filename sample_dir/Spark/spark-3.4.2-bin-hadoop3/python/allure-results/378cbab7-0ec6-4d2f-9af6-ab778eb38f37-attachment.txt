@@ -1,2 +1,0 @@
-column EMPLOYEE_ID
-null_count 0
