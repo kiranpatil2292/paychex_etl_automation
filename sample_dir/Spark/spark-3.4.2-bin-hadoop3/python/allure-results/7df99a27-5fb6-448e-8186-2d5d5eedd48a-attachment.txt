@@ -1,2 +1,0 @@
-count_duplicates EMPLOYEE_ID 0
-duplicate_counts {'EMPLOYEE_ID': 0}
